@@ -1,0 +1,13 @@
+image 720 720 96 4 1.10
+camera 2.8 4.45 4.0   0 0.90 0   35
+obj models/vintage_ball.obj
+
+material model       0.32 0.10 0.028   0.12 0.12 0.12   30  0
+material Ball_Brown  0.32 0.10 0.028   0.12 0.12 0.12   30  0
+material Seam_Brown  0.06 0.024 0.010  0.04 0.04 0.04   12  0
+material Lace_Tan    0.65 0.50 0.30    0.04 0.04 0.04   14  0
+material Slit_Dark   0.025 0.012 0.005 0.01 0.01 0.01   10  0
+material floor       0.34 0.39 0.44    0.00 0.00 0.00    1  0.21
+
+light -3.1 5.2 3.3   0 0.8 0   72 56 40
+light  3.8 3.2 -1.8  0 0.8 0   30 41 61
